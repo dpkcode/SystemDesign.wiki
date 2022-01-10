@@ -2,10 +2,6 @@ Welcome to the SystemDesign wiki!
 
 # Design Principles
 ## Design Frameworks
-### CIRCLES Method
-
-E – Evaluate Tradeoffs
-
-S – Summarize Recommendation
+[CIRCLES METHOD](https://github.com/dpkcode/SystemDesign/wiki/CIRCLES-METHOD)
 
 # Design Problems
