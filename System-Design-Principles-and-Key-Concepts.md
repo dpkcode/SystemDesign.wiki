@@ -1,6 +1,6 @@
 # Design Concepts
 ## Web Protocols
-## Load Balancers
+## [Load Balancers]
 ## Content Delivery Networks
 ## APIs
 ## Consistent Hashing
