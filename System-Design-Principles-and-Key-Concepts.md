@@ -7,6 +7,9 @@ These Internet exchange points (IXPs) are the primary locations where different 
 ## APIs
 ## Consistent Hashing
 ## CAP Theorem
+C-Consistency, A-Availability, P-Partition Tolerance
+Theorem states out of these three any distributed data store can only provide two
+The choice is between consistency and availability only when a network partition or failure happens. When there is no network failure, both availability and consistency can be satisfied
 ## Caching Strategies
 ## SQL vs. NoSQL
 ## Replication
