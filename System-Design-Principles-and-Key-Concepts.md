@@ -5,8 +5,7 @@
 Geographically distributed group of servers which work together to provide fast delivery of Internet content primarily assets like HTML pages, javascript files, stylesheets, images, and videos. CDN will place servers at the exchange points between different networks.
 These Internet exchange points (IXPs) are the primary locations where different Internet providers connect in order to provide each other access to traffic originating on their different networks. Reliability(availability), Redundancy, reduced latency primary advt.
 ## APIs
-## Consistent Hashing
-## CAP Theorem
+[Consistent Hashing](https://www.acodersjourney.com/system-design-interview-consistent-hashing/)## CAP Theorem
 C-Consistency : Every read receives the most recent write or an error.
 
 A-Availability: Every request receives a (non-error) response, without the guarantee that it contains the most recent write.
