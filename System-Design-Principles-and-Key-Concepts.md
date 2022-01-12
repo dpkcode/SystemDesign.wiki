@@ -8,8 +8,11 @@ These Internet exchange points (IXPs) are the primary locations where different 
 ## Consistent Hashing
 ## CAP Theorem
 C-Consistency : Every read receives the most recent write or an error.
+
 A-Availability: Every request receives a (non-error) response, without the guarantee that it contains the most recent write.
+
 P-Partition Tolerance: The system continues to operate despite an arbitrary number of messages being dropped (or delayed) by the network between nodes.
+
 When a network partition(division of network into relatively independent subnets) failure happens, it must be decided whether to cancel the operation and thus decrease the availability but ensure consistency or to proceed with the operation and thus provide availability but risk inconsistency. Thus, if there is a network partition, one has to choose between consistency and availability.
 
 Theorem states out of these three any distributed data store can only provide two
