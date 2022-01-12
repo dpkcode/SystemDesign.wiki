@@ -8,7 +8,7 @@ These Internet exchange points (IXPs) are the primary locations where different 
 
 ## APIs
 
-[Consistent Hashing](https://www.acodersjourney.com/system-design-interview-consistent-hashing/)
+## [Consistent Hashing](https://www.acodersjourney.com/system-design-interview-consistent-hashing/)
 
 ## CAP Theorem
 C-Consistency : Every read receives the most recent write or an error.
